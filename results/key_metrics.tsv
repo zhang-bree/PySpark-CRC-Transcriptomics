@@ -1,0 +1,15 @@
+指标	论文值	结果表数值	本地来源（无需上传原表）	取值说明
+共同 DEG	202	202	results/replication/stage2/intersection_R/common_all.tsv	与 intersection_PySpark/common_all.tsv 的基因及方向集合相等
+共同上调	49	49	results/replication/stage2/intersection_R/common_all.tsv	direction=up
+共同下调	153	153	results/replication/stage2/intersection_R/common_all.tsv	direction=down
+TCGA 原发肿瘤	624	624	results/replication/stage2/qc/TCGA_dedup_LRT_libraries.tsv	tissue=tumor
+TCGA 正常组织	51	51	results/replication/stage2/qc/TCGA_dedup_LRT_libraries.tsv	tissue=normal
+生存分析纳入	590	590	results/replication/stage4/cohort_flow.tsv	all/valid
+九基因固定评分五年 KM AUC	0.742	0.741779214829908	results/replication/stage4_revision/all_AUC.tsv	A / KM / 1825
+聚类亚群数	3	3	results/extension/stage5/cluster_lock.json	K
+子抽样 ARI 中位数	0.938	0.9382740335793978	results/extension/stage5/K_candidate_metrics.tsv	K=3, median_ARI
+板号校正前后 ARI	0.422	0.42184568754443336	results/extension/stage6/batch_lock.json	ARI
+临床 Cox 五折五年平均 AUC	0.753	0.7525307297443488	results/extension/stage6/internal_summary.tsv	M0 / 1825
+九基因 Cox 五折五年平均 AUC	0.683	0.6827273356138645	results/extension/stage6/internal_summary.tsv	M1 / 1825
+外部队列 OS 评价人数	556	556	results/extension/stage6/external_OS_flow.tsv	探索性 OS
+外部 LASSO-Cox 五年 AUC	0.598	0.597921622496961	results/extension/stage6/external_IPCW_AUC.tsv	M3 / 1825
