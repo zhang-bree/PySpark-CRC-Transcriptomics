@@ -1,0 +1,10 @@
+package	version	loads
+BiocManager	1.30.28	TRUE
+survival	3.8.3	TRUE
+survivalROC	1.0.3.1	TRUE
+pROC	1.19.1	TRUE
+glmnet	5.2	TRUE
+ranger	0.18.0	TRUE
+GEOquery	2.78.0	TRUE
+limma	3.66.0	TRUE
+edgeR	4.8.2	TRUE
