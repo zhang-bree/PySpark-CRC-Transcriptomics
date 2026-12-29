@@ -1,0 +1,30 @@
+{
+  "stage2_run": "stage2",
+  "species": 9606,
+  "DAVID": {
+    "launch_url": "https://davidbioinformatics.nih.gov/api.jsp",
+    "id_type": "ENTREZ_GENE_ID",
+    "categories": ["GOTERM_BP_DIRECT", "GOTERM_CC_DIRECT", "GOTERM_MF_DIRECT", "KEGG_PATHWAY"],
+    "main_background": "DAVID default for Homo sapiens, if verifiable",
+    "sensitivity_background": "four cohorts accepted and actually tested"
+  },
+  "enrichment_fallback": {
+    "GO_BP": "GO_Biological_Process_2023",
+    "GO_CC": "GO_Cellular_Component_2023",
+    "GO_MF": "GO_Molecular_Function_2023",
+    "KEGG": "KEGG_2021_Human",
+    "method": "one-sided hypergeometric; BH within category and background over all terms represented in the effective background",
+    "main_background": "union of genes annotated in each library",
+    "sensitivity_background": "that library universe intersected with genes accepted and tested in all four cohorts",
+    "p_threshold": 0.05,
+    "min_count": 3
+  },
+  "STRING": {"version":"12.0", "base":"https://version-12-0.string-db.org", "network_type":"functional", "required_score":400, "add_nodes":0},
+  "network": {"main":"Degree", "sensitivity":"MCC", "top":10, "tie_break":"ascending ASCII gene symbol", "layout_seed":2019},
+  "ROC": {
+    "sample_count": {"tumor":624, "normal":51},
+    "scale":"edgeR log2-CPM with stage2 filtered-library size multiplied by TMM factor",
+    "prior_count":1, "boot_replicates":1000, "seed":2019,
+    "AUC_reference":{"CCL19":0.900,"CXCL1":0.927,"CXCL5":0.869,"CXCL11":0.863,"CXCL12":0.980,"GNG4":0.682,"INSL5":0.903,"NMU":0.790,"PYY":0.995,"SST":0.989}
+  }
+}

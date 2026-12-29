@@ -1,0 +1,24 @@
+{
+  "geo": {
+    "GSE32323": {"platform":"GPL570","pairs":17,"tumor":17,"normal":17,"transform":"identity","unit":"published_log2_RMA"},
+    "GSE74602": {"platform":"GPL6104","pairs":0,"tumor":30,"normal":30,"transform":"identity","unit":"published_signed_working_scale"},
+    "GSE113513": {"platform":"GPL15207","pairs":14,"tumor":14,"normal":14,"transform":"log2","unit":"log2_published_signal"}
+  },
+  "cutoffs": {
+    "GSE32323":{"fdr":0.05,"lfc":1},
+    "GSE74602":{"fdr":0.05,"lfc":1},
+    "GSE113513":{"fdr":0.05,"lfc":1},
+    "TCGA":{"fdr":0.01,"lfc":2}
+  },
+  "geo_model":"tumor - normal; paired: ~ pair_id + tissue; unpaired: ~ tissue; limma eBayes defaults; BH; per-sample median by Entrez after transformation",
+  "tcga_model":"STAR unstranded; filterByExpr with design; reset library size; TMM; estimateDisp; glmFit / glmLRT; BH",
+  "sensitivity":["GSE32323 and GSE113513 unpaired","TCGA 647/51 without patient deduplication, same model","TCGA 624/51 with project and QL F-test"],
+  "intersection":"Uppercase trimmed official annotation symbol; valid characters A-Z 0-9 . _ -; reject within-cohort duplicate symbols and cross-GEO conflicting Entrez assignments; no alias inference",
+  "reference_only": {
+    "GSE32323":{"up":700,"down":745},
+    "GSE74602":{"up":815,"down":669},
+    "GSE113513":{"up":511,"down":773},
+    "TCGA":{"up":1205,"down":945},
+    "common":{"up":57,"down":150}
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "stage6.1",
+  "seed": 2019,
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "times": [
+    365,
+    1095,
+    1825
+  ],
+  "primary": 1825,
+  "tune_day": 1095,
+  "tuning": "mean within-inner-fold cumulative case/dynamic control IPCW AUC; at least 4 evaluable folds",
+  "lambda_log10_min": -3,
+  "lambda_log10_max": -0.5,
+  "lambda_count": 25,
+  "lasso_primary": "lambda.min (max mean AUC), ties larger lambda; lambda.1se sensitivity uses best mean minus its SE",
+  "rsf_grid": [
+    [
+      10,
+      5
+    ],
+    [
+      20,
+      10
+    ],
+    [
+      40,
+      10
+    ],
+    [
+      20,
+      20
+    ]
+  ],
+  "rsf_trees": 500,
+  "rsf_final_trees": 500,
+  "threads": 6,
+  "rsf_split": "logrank",
+  "rsf_cindex": "1-S(1095 days), ties handled by concordance",
+  "clinical": "age median from training plus fixed missing indicator only if both levels observed in training; AJCC I–IV plus unknown",
+  "batch": "plate groups >=10, remaining pooled, require >=2 groups and at least 30 residual df; preserve project, age, AJCC group and sex in joint linear model; center descriptive only",
+  "bootstrap": 1000,
+  "days_per_month": 30.4375,
+  "tolerance": 1e-09,
+  "strict_external": false,
+  "cox_glmnet_ties": "breslow"
+}

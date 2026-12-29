@@ -1,0 +1,19 @@
+{
+  "event_verified_for_exploratory_use": true,
+  "provider_OS_origin_confirmed": false,
+  "strict_validation": false,
+  "label": "Exploratory GEO-published overall survival; origin not directly bound",
+  "primary_GEO": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582",
+  "primary_study": "https://doi.org/10.1371/journal.pmed.1001453",
+  "primary_evidence": "GEO separately publishes os.delay (months), os.event, rfs.delay and rfs.event. Marisa Methods define surgery-to-relapse for RFS only.",
+  "barras": "https://doi.org/10.1158/1078-0432.CCR-16-0140",
+  "barras_supplement_status": "出版商正文将生存定义指向补充方法。历史附件和 Figshare 请求受限。作者机构公开复现包的 R 脚本已独立读到并校验，注明图 5、表 1 生存数据未公开，未定义 GEO 的 os.delay。论文补充方法的具体起点表述仍无法独立核实。",
+  "GDI1": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806759/pdf/#page=8",
+  "secondary_evidence": "GDI1 Figure 4 labels GSE39582 stage III OS as months after surgery, includes death HR and censoring. No provider statement binding all published OS records to surgery was found.",
+  "encoding": "0 censored; 1 death; months times 30.4375",
+  "TCGA_origin": "GDC diagnosis/index date; potential mismatch with surgery time origin.",
+  "analysis_scope": "Use only GEO OS; no substitution with RFS or DFS.",
+  "Barras_author_reproduction_archive": "https://bcf.sib.swiss/Projects/Analysis_script.zip",
+  "Barras_author_reproduction_script_sha256": "103812a6c795640ea83d69b265797e6dd71f3e96b857d8933d0e811130248f8e",
+  "Barras_author_reproduction_evidence": "The author archive reproducer explicitly states that the survival data for Figure 5 and Table 1 are not public; no definition of GEO os.delay or os.event is given there."
+}
